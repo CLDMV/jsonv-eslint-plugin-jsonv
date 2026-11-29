@@ -33,7 +33,8 @@ test("dist/index.cjs is the ESM default export", async () => {
 	const esm = await import(pathToFileURL(path.join(dist, "index.mjs")).href);
 	const cjs = require(path.join(dist, "index.cjs"));
 	assert.equal(cjs, esm.default);
-	assert.deepEqual(Object.keys(cjs).sort(), ["configs", "languages", "meta", "rules"]);
+	assert.equal(cjs.default, cjs);
+	assert.deepEqual(Object.keys(cjs).sort(), ["configs", "default", "languages", "meta", "rules"]);
 });
 
 test("dist/index.cjs is a verbatim copy of src/index.cjs, not a bundle", () => {
