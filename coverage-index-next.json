@@ -1,6 +1,6 @@
 {
 	"version": 1,
-	"commit": "cacf87c7e1c1a3e2f99b9ab213a719c1952e433d",
+	"commit": "f3b1c7a649b112252477053e83ad18b0e34a1b47",
 	"files": {
 		"src/index.mjs": {
 			"readPackageMeta": [
