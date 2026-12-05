@@ -1,0 +1,164 @@
+{
+	"version": 1,
+	"commit": "b288f2c86c189cef036353288447619a606b17ac",
+	"files": {
+		"src/index.mjs": {
+			"readPackageMeta": [
+				"tests/cjs-entry.test.vitest.mjs",
+				"tests/language-ast.test.vitest.mjs",
+				"tests/language-options.test.vitest.mjs",
+				"tests/language-parse.test.vitest.mjs",
+				"tests/linter.test.vitest.mjs",
+				"tests/plugin.test.vitest.mjs",
+				"tests/readme.test.vitest.mjs",
+				"tests/resolve.test.vitest.mjs",
+				"tests/rule-tester.test.vitest.mjs",
+				"tests/source-code.test.vitest.mjs"
+			],
+			"toEslintPosition": [
+				"tests/language-ast.test.vitest.mjs",
+				"tests/language-options.test.vitest.mjs",
+				"tests/language-parse.test.vitest.mjs",
+				"tests/linter.test.vitest.mjs",
+				"tests/readme.test.vitest.mjs",
+				"tests/resolve.test.vitest.mjs",
+				"tests/rule-tester.test.vitest.mjs",
+				"tests/source-code.test.vitest.mjs"
+			],
+			"convertLeaf": [
+				"tests/language-ast.test.vitest.mjs",
+				"tests/language-options.test.vitest.mjs",
+				"tests/language-parse.test.vitest.mjs",
+				"tests/linter.test.vitest.mjs",
+				"tests/readme.test.vitest.mjs",
+				"tests/resolve.test.vitest.mjs",
+				"tests/rule-tester.test.vitest.mjs",
+				"tests/source-code.test.vitest.mjs"
+			],
+			"convertNode": [
+				"tests/language-ast.test.vitest.mjs",
+				"tests/language-options.test.vitest.mjs",
+				"tests/language-parse.test.vitest.mjs",
+				"tests/linter.test.vitest.mjs",
+				"tests/readme.test.vitest.mjs",
+				"tests/resolve.test.vitest.mjs",
+				"tests/rule-tester.test.vitest.mjs",
+				"tests/source-code.test.vitest.mjs"
+			],
+			"buildProgram": [
+				"tests/language-ast.test.vitest.mjs",
+				"tests/language-options.test.vitest.mjs",
+				"tests/language-parse.test.vitest.mjs",
+				"tests/linter.test.vitest.mjs",
+				"tests/readme.test.vitest.mjs",
+				"tests/resolve.test.vitest.mjs",
+				"tests/rule-tester.test.vitest.mjs",
+				"tests/source-code.test.vitest.mjs"
+			],
+			"parse": [
+				"tests/cjs-entry.test.vitest.mjs",
+				"tests/language-ast.test.vitest.mjs",
+				"tests/language-options.test.vitest.mjs",
+				"tests/language-parse.test.vitest.mjs",
+				"tests/linter.test.vitest.mjs",
+				"tests/readme.test.vitest.mjs",
+				"tests/resolve.test.vitest.mjs",
+				"tests/rule-tester.test.vitest.mjs",
+				"tests/source-code.test.vitest.mjs"
+			],
+			"createSourceCode": [
+				"tests/linter.test.vitest.mjs",
+				"tests/readme.test.vitest.mjs",
+				"tests/resolve.test.vitest.mjs",
+				"tests/rule-tester.test.vitest.mjs",
+				"tests/source-code.test.vitest.mjs"
+			],
+			"validateLanguageOptions": [
+				"tests/cjs-entry.test.vitest.mjs",
+				"tests/linter.test.vitest.mjs",
+				"tests/plugin.test.vitest.mjs",
+				"tests/readme.test.vitest.mjs",
+				"tests/rule-tester.test.vitest.mjs"
+			]
+		},
+		"src/source-code.mjs": {
+			"constructor": [
+				"tests/linter.test.vitest.mjs",
+				"tests/readme.test.vitest.mjs",
+				"tests/resolve.test.vitest.mjs",
+				"tests/rule-tester.test.vitest.mjs",
+				"tests/source-code.test.vitest.mjs"
+			],
+			"getLines": [
+				"tests/source-code.test.vitest.mjs"
+			],
+			"(anonymous_2)": [
+				"tests/cjs-entry.test.vitest.mjs",
+				"tests/linter.test.vitest.mjs",
+				"tests/readme.test.vitest.mjs",
+				"tests/rule-tester.test.vitest.mjs",
+				"tests/source-code.test.vitest.mjs"
+			],
+			"(anonymous_3)": [
+				"tests/cjs-entry.test.vitest.mjs",
+				"tests/linter.test.vitest.mjs",
+				"tests/readme.test.vitest.mjs",
+				"tests/rule-tester.test.vitest.mjs",
+				"tests/source-code.test.vitest.mjs"
+			],
+			"traverse": [
+				"tests/linter.test.vitest.mjs",
+				"tests/readme.test.vitest.mjs",
+				"tests/rule-tester.test.vitest.mjs",
+				"tests/source-code.test.vitest.mjs"
+			],
+			"getParent": [
+				"tests/linter.test.vitest.mjs",
+				"tests/rule-tester.test.vitest.mjs",
+				"tests/source-code.test.vitest.mjs"
+			],
+			"getInlineConfigNodes": [
+				"tests/linter.test.vitest.mjs",
+				"tests/readme.test.vitest.mjs",
+				"tests/rule-tester.test.vitest.mjs",
+				"tests/source-code.test.vitest.mjs"
+			],
+			"(anonymous_7)": [
+				"tests/linter.test.vitest.mjs",
+				"tests/readme.test.vitest.mjs",
+				"tests/rule-tester.test.vitest.mjs",
+				"tests/source-code.test.vitest.mjs"
+			],
+			"getDisableDirectives": [
+				"tests/linter.test.vitest.mjs",
+				"tests/readme.test.vitest.mjs",
+				"tests/rule-tester.test.vitest.mjs",
+				"tests/source-code.test.vitest.mjs"
+			],
+			"applyInlineConfig": [
+				"tests/linter.test.vitest.mjs",
+				"tests/readme.test.vitest.mjs",
+				"tests/rule-tester.test.vitest.mjs",
+				"tests/source-code.test.vitest.mjs"
+			]
+		},
+		"src/visitor-keys.mjs": {
+			"isJsonvNode": [
+				"tests/source-code.test.vitest.mjs"
+			],
+			"getChildKeys": [
+				"tests/language-ast.test.vitest.mjs",
+				"tests/language-options.test.vitest.mjs",
+				"tests/language-parse.test.vitest.mjs",
+				"tests/linter.test.vitest.mjs",
+				"tests/readme.test.vitest.mjs",
+				"tests/resolve.test.vitest.mjs",
+				"tests/rule-tester.test.vitest.mjs",
+				"tests/source-code.test.vitest.mjs"
+			],
+			"(anonymous_2)": [
+				"tests/source-code.test.vitest.mjs"
+			]
+		}
+	}
+}
