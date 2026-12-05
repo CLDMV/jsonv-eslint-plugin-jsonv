@@ -1,4 +1,19 @@
 /**
+ *
+ *	@Project: @cldmv/eslint-plugin-jsonv
+ *	@Filename: tests/types/consumer.test-d.mts
+ *	@Date: 2026-09-28T20:00:50+00:00 (1790625650)
+ *	@Author: Nate Corcoran <CLDMV>
+ *	@Email: <Shinrai@users.noreply.github.com>
+ *	-----
+ *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
+ *	@Last modified time: 2026-12-04T20:34:50-08:00 (1796445290)
+ *	-----
+ *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
+ *
+ */
+
+/**
  * @fileoverview Type-level consumer test. It imports the BUILT declarations through the
  * package's own `exports` (a self-reference by package name resolves to `dist/index.d.mts`)
  * and uses them the way an `eslint.config.mts` and a custom rule would. It is compiled with
