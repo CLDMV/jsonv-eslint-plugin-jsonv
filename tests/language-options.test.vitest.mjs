@@ -1,13 +1,13 @@
 /**
  *
  *	@Project: @cldmv/eslint-plugin-jsonv
- *	@Filename: /tests/language-options.test.vitest.mjs
+ *	@Filename: tests/language-options.test.vitest.mjs
  *	@Date: 2026-09-28T20:00:50+00:00 (1790625650)
  *	@Author: Nate Corcoran <CLDMV>
  *	@Email: <Shinrai@users.noreply.github.com>
  *	-----
  *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
- *	@Last modified time: 2026-11-07T22:16:57-08:00 (1794118617)
+ *	@Last modified time: 2026-12-04T20:34:49-08:00 (1796445289)
  *	-----
  *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
  *

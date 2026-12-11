@@ -1,13 +1,13 @@
 /**
  *
  *	@Project: @cldmv/eslint-plugin-jsonv
- *	@Filename: /tests/cjs/entry.test.cjs
+ *	@Filename: tests/cjs/entry.test.cjs
  *	@Date: 2026-11-01T12:06:18-08:00 (1793563578)
  *	@Author: Nate Corcoran <CLDMV>
  *	@Email: <Shinrai@users.noreply.github.com>
  *	-----
  *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
- *	@Last modified time: 2026-11-07T20:58:02-08:00 (1794113882)
+ *	@Last modified time: 2026-12-04T20:34:49-08:00 (1796445289)
  *	-----
  *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
  *
@@ -33,7 +33,8 @@ test("dist/index.cjs is the ESM default export", async () => {
 	const esm = await import(pathToFileURL(path.join(dist, "index.mjs")).href);
 	const cjs = require(path.join(dist, "index.cjs"));
 	assert.equal(cjs, esm.default);
-	assert.deepEqual(Object.keys(cjs).sort(), ["configs", "languages", "meta", "rules"]);
+	assert.equal(cjs.default, cjs);
+	assert.deepEqual(Object.keys(cjs).sort(), ["configs", "default", "languages", "meta", "rules"]);
 });
 
 test("dist/index.cjs is a verbatim copy of src/index.cjs, not a bundle", () => {

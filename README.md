@@ -8,17 +8,17 @@ ESLint plugin for validating `.jsonv` files using the [@cldmv/jsonv](https://git
 
 ## ✨ What's New
 
-### Latest: v2.0.0 (November 2026)
+### Latest: v2.0.2 (December 2026)
 
-- **`JsonvSourceCode` moved to its own subpath** — the package root now exports only the plugin, and rule authors import the class with `import { JsonvSourceCode } from "@cldmv/eslint-plugin-jsonv/source-code"`. The rules, language and options are unchanged, and `require()` and the default import still return the plugin ([#109](https://github.com/CLDMV/jsonv-eslint-plugin-jsonv/pull/109)).
-- [View full v2.0.0 Changelog](https://github.com/CLDMV/jsonv-eslint-plugin-jsonv/blob/master/docs/changelog/v2/v2.0.0.md)
+- **Dev tooling bump, no runtime change** — `@cldmv/fix-headers` 2.6.4, `@cldmv/configs` 1.7.0 and `@cldmv/vitest-runner` 2.0.0, plus the `mark-implemented-dev` workflow and a `cla.yml` sync ([#116](https://github.com/CLDMV/jsonv-eslint-plugin-jsonv/pull/116), [#118](https://github.com/CLDMV/jsonv-eslint-plugin-jsonv/pull/118), [#119](https://github.com/CLDMV/jsonv-eslint-plugin-jsonv/pull/119), [#121](https://github.com/CLDMV/jsonv-eslint-plugin-jsonv/pull/121)). The published package is unchanged.
+- [View full v2.0.2 Changelog](https://github.com/CLDMV/jsonv-eslint-plugin-jsonv/blob/master/docs/changelog/v2/v2.0.2.md)
 
 ### Recent Releases
 
+- **v2.0.1** (December 2026) — `require()` keeps `.default`; the rules, language and options are unchanged ([Changelog](https://github.com/CLDMV/jsonv-eslint-plugin-jsonv/blob/master/docs/changelog/v2/v2.0.1.md))
+- **v2.0.0** (November 2026) — `JsonvSourceCode` moved to the `@cldmv/eslint-plugin-jsonv/source-code` subpath; the package root exports only the plugin ([#109](https://github.com/CLDMV/jsonv-eslint-plugin-jsonv/pull/109)) ([Changelog](https://github.com/CLDMV/jsonv-eslint-plugin-jsonv/blob/master/docs/changelog/v2/v2.0.0.md))
 - **v1.1.2** (November 2026) — tooling release: tests run against `src/` through `devCondition()`, type scripts split into `types:check` and `types:build`; no plugin code changed ([#92](https://github.com/CLDMV/jsonv-eslint-plugin-jsonv/pull/92), [#94](https://github.com/CLDMV/jsonv-eslint-plugin-jsonv/pull/94)) ([Changelog](https://github.com/CLDMV/jsonv-eslint-plugin-jsonv/blob/master/docs/changelog/v1/v1.1.2.md))
 - **v1.1.1** (November 2026) — `engines.node` back to the runtime range `^20.19.0 || ^22.13.0 || >=24`; the 22.22.0 development floor moves to `devEngines` ([#88](https://github.com/CLDMV/jsonv-eslint-plugin-jsonv/pull/88)) ([Changelog](https://github.com/CLDMV/jsonv-eslint-plugin-jsonv/blob/master/docs/changelog/v1/v1.1.1.md))
-- **v1.1.0** (November 2026) — plugin moved into `src/`, built with tsup, with a `require()` entry and an `eslint-plugin-jsonv-dev` export condition; `engines.node` narrowed to `>=22.22.0` (#82, #83) ([Changelog](https://github.com/CLDMV/jsonv-eslint-plugin-jsonv/blob/master/docs/changelog/v1/v1.1.0.md))
-- **v1.0.17** (October 2026) — development dependencies only: `eslint` 10.12.0, vitest 5.0.3 and `@cldmv/vitest-runner` 1.5.3; no plugin code changed (#59, #60, #62, #64) ([Changelog](https://github.com/CLDMV/jsonv-eslint-plugin-jsonv/blob/master/docs/changelog/v1/v1.0.17.md))
 
 📚 **For complete version history, see [docs/changelog/](https://github.com/CLDMV/jsonv-eslint-plugin-jsonv/tree/master/docs/changelog/) and the [GitHub Releases](https://github.com/CLDMV/jsonv-eslint-plugin-jsonv/releases).**
 

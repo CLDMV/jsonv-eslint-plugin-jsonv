@@ -1,13 +1,13 @@
 /**
  *
  *	@Project: @cldmv/eslint-plugin-jsonv
- *	@Filename: /tests/cjs-entry.test.vitest.mjs
+ *	@Filename: tests/cjs-entry.test.vitest.mjs
  *	@Date: 2026-11-01T12:06:56-08:00 (1793563616)
  *	@Author: Nate Corcoran <CLDMV>
  *	@Email: <Shinrai@users.noreply.github.com>
  *	-----
  *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
- *	@Last modified time: 2026-11-01T16:27:58-08:00 (1793579278)
+ *	@Last modified time: 2026-12-04T20:34:49-08:00 (1796445289)
  *	-----
  *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
  *
@@ -15,7 +15,7 @@
 
 /**
  * @fileoverview The CommonJS entry, from source: `require("src/index.cjs")` returns the ESM
- * plugin object itself, the package name resolves to src/ under the `eslint-plugin-jsonv-dev`
+ * plugin object itself (with `.default` pointing back at it), the package name resolves to src/ under the `eslint-plugin-jsonv-dev`
  * condition, and the require(esm) guard explains itself on a Node.js without require(esm).
  */
 import { spawnSync } from "node:child_process";
@@ -34,9 +34,19 @@ describe("src/index.cjs", () => {
 		const cjs = require(cjsEntry);
 		// Node's own loader (not Vitest's module graph) loads both, so they share one module instance.
 		expect(cjs).toBe(require(path.join(root, "src", "index.mjs")).default);
-		expect(Object.keys(cjs).sort()).toEqual(Object.keys(plugin).sort());
+		expect(Object.keys(cjs).sort()).toEqual([...Object.keys(plugin), "default"].sort());
 		expect(cjs.meta).toEqual(plugin.meta);
-		expect(Object.keys(cjs).sort()).toEqual(["configs", "languages", "meta", "rules"]);
+		expect(Object.keys(cjs).sort()).toEqual(["configs", "default", "languages", "meta", "rules"]);
+	});
+
+	it("keeps .default and the ESM name on the plugin object", () => {
+		const cjs = require(cjsEntry);
+		expect(cjs).toBe(require(path.join(root, "src", "index.mjs")).default);
+		expect(cjs.default).toBe(cjs);
+		// Vitest's module graph holds its own copy of src/index.mjs, so the named parts are compared by shape.
+		expect(Object.keys(cjs.rules)).toEqual(Object.keys(plugin.rules));
+		expect(Object.keys(cjs.configs)).toEqual(Object.keys(plugin.configs));
+		expect(Object.keys(cjs.languages)).toEqual(Object.keys(plugin.languages));
 	});
 
 	it("lints through a flat config that puts require() under plugins", async () => {
