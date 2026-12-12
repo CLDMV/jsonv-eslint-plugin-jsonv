@@ -10,7 +10,7 @@ ESLint plugin for validating `.jsonv` files using the [@cldmv/jsonv](https://git
 
 ### Latest: v2.0.2 (December 2026)
 
-- **Dev tooling bump, no runtime change** — `@cldmv/fix-headers` 2.6.4, `@cldmv/configs` 1.7.0 and `@cldmv/vitest-runner` 2.0.0, plus the `mark-implemented-dev` workflow and a `cla.yml` sync ([#116](https://github.com/CLDMV/jsonv-eslint-plugin-jsonv/pull/116), [#118](https://github.com/CLDMV/jsonv-eslint-plugin-jsonv/pull/118), [#119](https://github.com/CLDMV/jsonv-eslint-plugin-jsonv/pull/119), [#121](https://github.com/CLDMV/jsonv-eslint-plugin-jsonv/pull/121)). The published package is unchanged.
+- **Dev tooling bump, no runtime change** — `@cldmv/fix-headers` 2.6.4, `@cldmv/configs` 1.7.0 and `@cldmv/vitest-runner` 2.1.0, plus the `mark-implemented-dev` workflow and a `cla.yml` sync ([#116](https://github.com/CLDMV/jsonv-eslint-plugin-jsonv/pull/116), [#118](https://github.com/CLDMV/jsonv-eslint-plugin-jsonv/pull/118), [#119](https://github.com/CLDMV/jsonv-eslint-plugin-jsonv/pull/119), [#121](https://github.com/CLDMV/jsonv-eslint-plugin-jsonv/pull/121)). The published package is unchanged.
 - [View full v2.0.2 Changelog](https://github.com/CLDMV/jsonv-eslint-plugin-jsonv/blob/master/docs/changelog/v2/v2.0.2.md)
 
 ### Recent Releases
