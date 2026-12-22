@@ -10,7 +10,7 @@ ESLint plugin for validating `.jsonv` files using the [@cldmv/jsonv](https://git
 
 ### Latest: v2.0.4 (December 2026)
 
-- **Dev tooling only** — `@cldmv/fix-headers` 2.8.0, `@cldmv/configs` 1.8.0 and `@cldmv/vitest-runner` 2.2.4 ([#130](https://github.com/CLDMV/jsonv-eslint-plugin-jsonv/pull/130), [#132](https://github.com/CLDMV/jsonv-eslint-plugin-jsonv/pull/132), [#133](https://github.com/CLDMV/jsonv-eslint-plugin-jsonv/pull/133), [#134](https://github.com/CLDMV/jsonv-eslint-plugin-jsonv/pull/134), [#135](https://github.com/CLDMV/jsonv-eslint-plugin-jsonv/pull/135)). The pre-commit hook also installs from a git worktree. No runtime code changed.
+- **Dev tooling only** — `@cldmv/fix-headers` 2.9.0, `@cldmv/configs` 1.8.1 and `@cldmv/vitest-runner` 2.2.4 ([#130](https://github.com/CLDMV/jsonv-eslint-plugin-jsonv/pull/130), [#132](https://github.com/CLDMV/jsonv-eslint-plugin-jsonv/pull/132), [#133](https://github.com/CLDMV/jsonv-eslint-plugin-jsonv/pull/133), [#134](https://github.com/CLDMV/jsonv-eslint-plugin-jsonv/pull/134), [#135](https://github.com/CLDMV/jsonv-eslint-plugin-jsonv/pull/135), [#137](https://github.com/CLDMV/jsonv-eslint-plugin-jsonv/pull/137)). The pre-commit hook also installs from a git worktree. No runtime code changed.
 - [View full v2.0.4 Changelog](https://github.com/CLDMV/jsonv-eslint-plugin-jsonv/blob/master/docs/changelog/v2/v2.0.4.md)
 
 ### Recent Releases
